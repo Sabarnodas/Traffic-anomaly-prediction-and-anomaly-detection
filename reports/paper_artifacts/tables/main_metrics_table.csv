@@ -1,0 +1,5 @@
+paper_model_label,model_family,benchmark_scope,benchmark_regime_label,node_count,train_samples,val_samples,test_samples,test_mae,test_rmse,test_mape,mae_improvement_vs_naive,rmse_improvement_vs_naive,mape_improvement_vs_naive
+HistGradientBoosting (Relaxed Benchmark),non_graph_tabular,primary,Relaxed Window,314,260,56,56,26.394601821899414,39.81958770751953,0.2004919946193695,0.3491307004205279,0.31285814880084356,0.23317882685642866
+STGCN (Relaxed Benchmark),graph_neural_network,primary,Relaxed Window,314,260,56,56,117.33172607421875,183.50503540039062,0.7943673133850098,0.2938358311194106,0.19204426502392488,0.47899982517706685
+STGCN (Complete-Window Reference),graph_neural_network,secondary,Complete Window,146,142,31,31,67.63646697998047,144.79534912109375,0.18743634223937988,0.1872403871506698,0.16387338304757865,0.13167363358767875
+DCRNN (Complete-Window Reference),graph_recurrent_network,secondary,Complete Window,146,142,31,31,78.2229232788086,171.34303283691406,0.2310558557510376,0.060027294760308145,0.010572706555076302,-0.0704001650136538

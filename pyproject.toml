@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traffic-anomaly"
+version = "0.1.0"
+description = "Foundational pipeline for traffic anomaly prediction and anomaly detection."
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "pyarrow>=14.0",
+    "openpyxl>=3.1",
+    "PyYAML>=6.0",
+    "pyogrio>=0.7",
+    "torch>=2.0",
+    "torch-geometric>=2.4",
+    "scikit-learn>=1.3",
+    "networkx>=3.1",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

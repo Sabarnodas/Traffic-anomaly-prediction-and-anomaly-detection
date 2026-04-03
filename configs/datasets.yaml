@@ -1,0 +1,19 @@
+raw_data:
+  weather_csv: "D:\\Traffic anomaly prediction and anomaly detection\\data\\raw\\weather\\noaa_laguardia_weather_daily_2025_01.csv"
+  taxi_parquet: "D:\\Traffic anomaly prediction and anomaly detection\\data\\raw\\taxi\\nyc_yellow_taxi_tripdata_2025_01.parquet"
+  taxi_zone_lookup_csv: "D:\\Traffic anomaly prediction and anomaly detection\\data\\raw\\taxi\\nyc_taxi_zone_lookup.csv"
+  traffic_counts_csv: "D:\\Traffic anomaly prediction and anomaly detection\\data\\raw\\traffic\\nyc_traffic_volume_counts_historical.csv"
+  events_csv: "D:\\Traffic anomaly prediction and anomaly detection\\data\\raw\\events\\nyc_permitted_events_historical_empty_placeholder.csv"
+  lion_gdb_path: "D:\\Traffic anomaly prediction and anomaly detection\\data\\raw\\road_network\\nyc_lion_26a\\lion\\lion.gdb"
+
+outputs:
+  processed_dir: "D:\\Traffic anomaly prediction and anomaly detection\\data\\processed"
+  manifest_path: "D:\\Traffic anomaly prediction and anomaly detection\\reports\\build_manifest.json"
+
+features:
+  weather:
+    srdf_lambda_decay: 0.3
+    rain_on_snow_multiplier: 1.4
+  taxi:
+    fare_anomaly_zscore: 2.5
+    rolling_window_hours: 24

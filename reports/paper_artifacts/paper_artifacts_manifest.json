@@ -1,0 +1,24 @@
+{
+  "generated_at_utc": "2026-04-03T04:26:15.830320+00:00",
+  "config_path": "configs/datasets.yaml",
+  "benchmark_version": "relaxed_default_v1",
+  "outputs": {
+    "main_metrics_table": "D:\\Traffic anomaly prediction and anomaly detection\\reports\\paper_artifacts\\tables\\main_metrics_table.csv",
+    "ablation_table": "D:\\Traffic anomaly prediction and anomaly detection\\reports\\paper_artifacts\\tables\\ablation_table.csv",
+    "case_study_table": "D:\\Traffic anomaly prediction and anomaly detection\\reports\\paper_artifacts\\tables\\case_study_table.csv",
+    "graph_window_selection_figure": "D:\\Traffic anomaly prediction and anomaly detection\\reports\\paper_artifacts\\figures\\graph_window_selection.png",
+    "top_anomaly_types_figure": "D:\\Traffic anomaly prediction and anomaly detection\\reports\\paper_artifacts\\figures\\top_anomaly_types.png",
+    "summary_markdown": "D:\\Traffic anomaly prediction and anomaly detection\\reports\\paper_artifacts\\PAPER_RESULTS_SUMMARY.md",
+    "reproducibility_script": "scripts\\rebuild_final_paper_artifacts.ps1"
+  },
+  "table_sizes": {
+    "main_metrics_rows": 4,
+    "ablation_rows": 6,
+    "case_study_rows": 9
+  },
+  "highlights": {
+    "best_primary_model": "HistGradientBoosting (Relaxed Benchmark)",
+    "best_primary_mae": 26.394601821899414,
+    "directional_case_count": 9
+  }
+}
